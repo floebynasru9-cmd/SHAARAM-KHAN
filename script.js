@@ -78,14 +78,16 @@
         const bounds = heroArt.getBoundingClientRect();
         const x = (event.clientX - bounds.left) / bounds.width - 0.5;
         const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-        heroArt.style.setProperty('--pointer-x', `${x * 12}px`);
-        heroArt.style.setProperty('--pointer-y', `${y * 12}px`);
-        const vinyl = heroArt.querySelector('.vinyl-wrap');
-        if (vinyl) vinyl.style.marginLeft = `${x * 10}px`;
+        heroArt.style.setProperty('--pointer-x', `${x * 13}px`);
+        heroArt.style.setProperty('--pointer-y', `${y * 13}px`);
+        heroArt.style.setProperty('--tilt-x', `${y * -3}deg`);
+        heroArt.style.setProperty('--tilt-y', `${x * 4}deg`);
       });
       heroArt.addEventListener('pointerleave', () => {
-        const vinyl = heroArt.querySelector('.vinyl-wrap');
-        if (vinyl) vinyl.style.marginLeft = '';
+        heroArt.style.setProperty('--pointer-x', '0px');
+        heroArt.style.setProperty('--pointer-y', '0px');
+        heroArt.style.setProperty('--tilt-x', '0deg');
+        heroArt.style.setProperty('--tilt-y', '0deg');
       });
     }
   }

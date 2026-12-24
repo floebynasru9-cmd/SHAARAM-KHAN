@@ -1,6 +1,6 @@
 # Shaaram Khan — Artist Website
 
-A responsive, single-page singer/artist portfolio with a cinematic dark theme, CSS 3D vinyl artwork, scroll reveals, a mobile navigation menu, and pointer-tilt interactions.
+A responsive, single-page singer/artist portfolio with a cinematic dark theme, deeper CSS 3D vinyl artwork, floating custom sticker illustrations, scroll reveals, a mobile navigation menu, and pointer-reactive depth effects.
 
 ## Project files
 
@@ -8,6 +8,7 @@ A responsive, single-page singer/artist portfolio with a cinematic dark theme, C
 - `styles.css` — layout, responsive styling, and 3D-inspired visual effects
 - `script.js` — mobile menu, scroll progress, reveal animations, and pointer interactions
 - `assets/favicon.svg` — site icon
+- `assets/sticker-headphones.svg`, `assets/sticker-star.svg`, `assets/sticker-note.svg` — custom decorative sticker artwork
 
 ## Run locally
 
@@ -59,6 +60,10 @@ Search in `index.html` and replace the demo details:
 - Update the page title and SEO description if desired.
 
 The current copy intentionally avoids inventing real releases, venues, awards, or personal biography details. The release and event areas are marked as coming soon until official information is added.
+
+## 3D visuals and stickers
+
+The hero section includes a slowly rotating 3D-style vinyl record, layered orbital rings, floating headphones/star/“ON REPEAT” stickers, and pointer-responsive depth. The story, featured music, and live sections also include dimensional sticker accents and soft 3D hover motion. Motion is reduced automatically for visitors who have enabled reduced motion in their operating system.
 
 ## Notes
 
