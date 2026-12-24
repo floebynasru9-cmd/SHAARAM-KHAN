@@ -1,78 +1,68 @@
-# Shaaram Khan — Artist Website
+# SHAARAM KHAN — Official Artist Experience
 
-A responsive, single-page singer/artist portfolio with a cinematic dark theme, deeper CSS 3D vinyl artwork, floating custom sticker illustrations, scroll reveals, a mobile navigation menu, and pointer-reactive depth effects.
+A redesigned, responsive artist website with a midnight-blue / electric-violet / neon-lime visual theme, 3D motion, the user's supplied Shaaram Khan artwork, and a Deezer artist player/catalogue.
 
-## Project files
+## What is included
 
-- `index.html` — page content and structure
-- `styles.css` — layout, responsive styling, and 3D-inspired visual effects
-- `script.js` — mobile menu, scroll progress, reveal animations, and pointer interactions
-- `assets/favicon.svg` — site icon
-- `assets/sticker-headphones.svg`, `assets/sticker-star.svg`, `assets/sticker-note.svg` — custom decorative sticker artwork
-- `assets/tu-yaad-aane-laga-artwork.webp` — artwork uploaded for “Tu Yaad Aane Laga”
+- `index.html` — complete website structure and page title / SEO metadata
+- `styles.css` — new visual theme, responsive layouts, 3D effects, stickers and animations
+- `script.js` — mobile navigation, scroll progress, reveal motion, hero tilt and working track search
+- `assets/shaaram-khan-photo.webp` — the photo uploaded in the chat, enlarged for display without cropping or changing its content
+- `assets/tu-yaad-aane-laga-artwork.webp` — the same supplied artwork in the featured release section
+- `assets/sticker-headphones.svg`, `assets/sticker-star.svg`, `assets/sticker-note.svg` — decorative stickers
+- `assets/favicon.svg` — updated SK site icon
+- `extract-zip.ps1` and `extract-zip.sh` — ZIP extraction helpers
 
 ## Run locally
 
-No build tools or package installation are required.
+No npm install, framework, build command or backend is required.
 
-1. Unzip the project folder.
-2. Open `index.html` in a browser.
-3. For a local web server, open a terminal in this folder and run:
+1. Extract the ZIP.
+2. Open a terminal in the extracted folder.
+3. Run:
 
    ```bash
    python -m http.server 8000
    ```
 
-4. Visit `http://localhost:8000`.
+4. Open `http://localhost:8000` in your browser.
+
+You can also open `index.html` directly, although running the local server is recommended for iframe testing.
 
 ## Unzip commands
 
-**Windows PowerShell** (run from the folder containing the downloaded ZIP):
+**Windows PowerShell** (run in the folder containing the ZIP):
 
 ```powershell
 Expand-Archive -Path .\shaaram-khan-website.zip -DestinationPath .\shaaram-khan-website -Force
 ```
 
-**macOS / Linux**:
+**Windows Command Prompt** (if 7-Zip is installed):
+
+```cmd
+"C:\Program Files\7-Zip\7z.exe" x shaaram-khan-website.zip -o shaaram-khan-website -y
+```
+
+**macOS / Linux:**
 
 ```bash
 unzip -o shaaram-khan-website.zip -d shaaram-khan-website
 ```
 
-The ZIP also includes helper scripts: `extract-zip.ps1` for PowerShell and `extract-zip.sh` for macOS/Linux. Run them from the folder where the ZIP is located.
+Helper scripts are also included: `extract-zip.ps1` for PowerShell and `extract-zip.sh` for macOS/Linux.
 
-## Publish with GitHub Pages
+## Publish to GitHub Pages
 
-1. Create a new GitHub repository, for example `shaaram-khan-website`.
-2. Upload the contents of this folder to the repository root (make sure `index.html` is at the root, not inside another nested folder).
-3. Open **Settings → Pages** in the repository.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-6. GitHub Pages will publish the website and show its URL in the Pages settings.
-
-## Personalize before publishing
-
-Search in `index.html` and replace the demo details:
-
-- `booking@example.com` with the artist's real booking/contact email.
-- The Instagram, YouTube, and Spotify links with official artist profile URLs. The Deezer artist link is set to the profile supplied for Shaaram Khan.
-- The biography text with approved artist biography details.
-- The event message with real performance dates and venues when available. Release titles, dates, durations, and Deezer track links were populated from the supplied Deezer artist page and can be updated as new music is released.
-- Update the page title and SEO description if desired.
-
-The current copy intentionally avoids inventing real releases, venues, awards, or personal biography details. The release and event areas are marked as coming soon until official information is added.
-
-## 3D visuals and stickers
-
-The hero section includes a slowly rotating 3D-style vinyl record, layered orbital rings, floating headphones/star/“ON REPEAT” stickers, and pointer-responsive depth. The story, featured music, and live sections also include dimensional sticker accents and soft 3D hover motion. Motion is reduced automatically for visitors who have enabled reduced motion in their operating system.
-
-## Notes
-
-- Google Fonts are loaded from Google Fonts; the site uses system fallbacks if the fonts cannot load.
-- The page is static HTML/CSS/JavaScript and is suitable for GitHub Pages. The music section includes an embedded Deezer artist player, a direct Deezer link for each listed release, and the uploaded “Tu Yaad Aane Laga” artwork.
-- No framework, build step, API key, or backend is required.
-
+1. Create a GitHub repository.
+2. Upload the **contents** of this folder to the repository root. `index.html` must be at the root level.
+3. Open **Settings → Pages**.
+4. Set the source to **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+5. Open the Pages URL shown by GitHub.
 
 ## Deezer integration
 
-The music section uses the supplied Deezer artist profile (`195186637`) as an embedded Deezer artist widget. It also includes direct Deezer track links for the 13 releases visible on that artist page. The uploaded image is used as the cover artwork for “Tu Yaad Aane Laga”. If the embedded Deezer player is blocked by browser settings, visitors can use the direct “Open artist profile” link and per-track links.
+The music area includes the artist widget for `https://www.deezer.com/en/artist/195186637`, a featured link for `Tu Yaad Aane Laga`, and 13 release links listed on the artist page. The embedded player requires internet access and may be affected by browser or regional playback availability. Direct Deezer links remain available if the embed cannot load.
+
+## Before publishing
+
+The site uses only verified artist/music links supplied or visible on the Deezer artist page. Add an approved booking email and official social profile links when those details are available. Do not replace the artist photo with an unrelated stock image.
