@@ -1,12 +1,12 @@
 # SHAARAM KHAN — Official Artist Experience
 
-A redesigned, responsive artist website with a midnight-blue / electric-violet / neon-lime visual theme, 3D motion, the user's supplied Shaaram Khan artwork, and a Deezer artist player/catalogue.
+A redesigned, responsive artist website with a midnight-blue / electric-violet / neon-lime visual theme, 3D motion, the user's supplied Shaaram Khan artwork, and the official Spotify artist player.
 
 ## What is included
 
 - `index.html` — complete website structure and page title / SEO metadata
 - `styles.css` — new visual theme, responsive layouts, 3D effects, stickers and animations
-- `script.js` — mobile navigation, scroll progress, reveal motion, hero tilt and working track search
+- `script.js` — mobile navigation, scroll progress, reveal motion, hero tilt and working Spotify track search links
 - `assets/shaaram-khan-photo.webp` — the photo uploaded in the chat, enlarged for display without cropping or changing its content
 - `assets/tu-yaad-aane-laga-artwork.webp` — the same supplied artwork in the featured release section
 - `assets/sticker-headphones.svg`, `assets/sticker-star.svg`, `assets/sticker-note.svg` — decorative stickers
@@ -59,10 +59,14 @@ Helper scripts are also included: `extract-zip.ps1` for PowerShell and `extract-
 4. Set the source to **Deploy from a branch**, choose `main` and `/ (root)`, then save.
 5. Open the Pages URL shown by GitHub.
 
-## Deezer integration
+## Spotify integration
 
-The music area includes the artist widget for `https://www.deezer.com/en/artist/195186637`, a featured link for `Tu Yaad Aane Laga`, and 13 release links listed on the artist page. The embedded player requires internet access and may be affected by browser or regional playback availability. Direct Deezer links remain available if the embed cannot load.
+- Official artist profile: https://open.spotify.com/artist/7vUOtfCPtolvT5FaSpZHva
+- The music section embeds the Spotify artist player using Spotify's public embed URL.
+- The featured “Tu Yaad Aane Laga” button and each catalogue card open a Spotify search for the song title plus “Shaaram Khan”.
+- The catalogue titles and release details were carried over from the previous Deezer-based list. They are **not verified Spotify track IDs**; use Spotify's search result to confirm the exact matching recording.
+- Spotify playback and some embed features may require a Spotify account, may vary by region, and remain subject to Spotify's availability and browser settings. If the embed does not load, use the direct Spotify profile link.
 
 ## Before publishing
 
-The site uses only verified artist/music links supplied or visible on the Deezer artist page. Add an approved booking email and official social profile links when those details are available. Do not replace the artist photo with an unrelated stock image.
+The Spotify artist profile link was supplied by the site owner. Catalogue cards use Spotify search links rather than unverified direct track IDs. Add an approved booking email and official social profile links when those details are available. Do not replace the artist photo with an unrelated stock image.
