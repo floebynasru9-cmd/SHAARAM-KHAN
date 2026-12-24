@@ -9,6 +9,7 @@ A responsive, single-page singer/artist portfolio with a cinematic dark theme, d
 - `script.js` — mobile menu, scroll progress, reveal animations, and pointer interactions
 - `assets/favicon.svg` — site icon
 - `assets/sticker-headphones.svg`, `assets/sticker-star.svg`, `assets/sticker-note.svg` — custom decorative sticker artwork
+- `assets/tu-yaad-aane-laga-artwork.webp` — artwork uploaded for “Tu Yaad Aane Laga”
 
 ## Run locally
 
@@ -54,9 +55,9 @@ The ZIP also includes helper scripts: `extract-zip.ps1` for PowerShell and `extr
 Search in `index.html` and replace the demo details:
 
 - `booking@example.com` with the artist's real booking/contact email.
-- The Instagram, YouTube, and Spotify links with official artist profile URLs.
+- The Instagram, YouTube, and Spotify links with official artist profile URLs. The Deezer artist link is set to the profile supplied for Shaaram Khan.
 - The biography text with approved artist biography details.
-- The release cards and event message with real releases, artwork, dates, venues, and listening links when available.
+- The event message with real performance dates and venues when available. Release titles, dates, durations, and Deezer track links were populated from the supplied Deezer artist page and can be updated as new music is released.
 - Update the page title and SEO description if desired.
 
 The current copy intentionally avoids inventing real releases, venues, awards, or personal biography details. The release and event areas are marked as coming soon until official information is added.
@@ -68,5 +69,10 @@ The hero section includes a slowly rotating 3D-style vinyl record, layered orbit
 ## Notes
 
 - Google Fonts are loaded from Google Fonts; the site uses system fallbacks if the fonts cannot load.
-- The page is static HTML/CSS/JavaScript and is suitable for GitHub Pages.
+- The page is static HTML/CSS/JavaScript and is suitable for GitHub Pages. The music section includes an embedded Deezer artist player, a direct Deezer link for each listed release, and the uploaded “Tu Yaad Aane Laga” artwork.
 - No framework, build step, API key, or backend is required.
+
+
+## Deezer integration
+
+The music section uses the supplied Deezer artist profile (`195186637`) as an embedded Deezer artist widget. It also includes direct Deezer track links for the 13 releases visible on that artist page. The uploaded image is used as the cover artwork for “Tu Yaad Aane Laga”. If the embedded Deezer player is blocked by browser settings, visitors can use the direct “Open artist profile” link and per-track links.
